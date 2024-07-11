@@ -1,6 +1,7 @@
-# Linux
+# Install
+## Linux
 
-## Running binary files
+### Running binary files
 Install wget from your Linux distro's package manager 
 `sudo apt install wget`
 
@@ -16,7 +17,7 @@ Run file
 ` ./NT `
 
 
-# Adding to path
+### Adding to path
 Adding nucleus to $PATH allows you to run the text editor from anywhere on your system in the terminal with the NT command. Alternatively I would recommend for convenience to rename NT to nt if you want to make it easier to run in the terminal.
 
 Find Location of path
@@ -30,7 +31,7 @@ Run file to make sure everything is working properly
 
 *If you run into any problems try to repeat the install steps once again to make sure something did not go wrong.*
 
-## Editing code and compiling from source
+### Editing code and compiling from source
 clone the GitHub repo
 `git clone https://github.com/jacobnelsonfoale/nucleus-Editor`
 
@@ -43,5 +44,5 @@ https://pypi.org/project/pyinstaller/
 
 *NOTE: When using pyinstaller remember to use --onefile flag when compiling otherwise the file will have to be bundled with other files. Windows defender will flag the app if you add this flag and most likely if you remove it as well.*
 
-# Windows
+## Windows
 * You can run nucleus-editor under windows but no documentation has been written yet.
