@@ -45,4 +45,8 @@ https://pypi.org/project/pyinstaller/
 *NOTE: When using pyinstaller remember to use --onefile flag when compiling otherwise the file will have to be bundled with other files. Windows defender will flag the app if you add this flag and most likely if you remove it as well.*
 
 ## Windows
-* You can run nucleus-editor under windows but no documentation has been written yet.
+Go to the [Releases](https://github.com/jacobnelsonfoale/nucleus-Editor/releases) page the GitHub repo and download the installer. Run and install like any other app. 
+
+### Making changes
+If you would like to make changes and compile on windows then download [pyinstaller](https://pyinstaller.org/en/stable/) and run
+`pyinstaller main.py --onefile --windowed`
