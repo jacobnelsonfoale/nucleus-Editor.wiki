@@ -48,5 +48,5 @@ https://pypi.org/project/pyinstaller/
 Go to the [Releases](https://github.com/jacobnelsonfoale/nucleus-Editor/releases) page the GitHub repo and download the installer. Run and install like any other app. 
 
 ### Making changes
-If you would like to make changes and compile on windows then download [pyinstaller](https://pyinstaller.org/en/stable/) and run
+If you would like to make changes and compile on windows then download [pyinstaller](https://pyinstaller.org/en/stable/) and run. \
 `pyinstaller main.py --onefile --windowed`
