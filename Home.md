@@ -6,5 +6,5 @@ Nucleus-editor is a free open source GUI text editor currently only with builds 
 ## Getting started
 https://github.com/jacobnelsonfoale/nucleus-Editor/wiki/Getting-Started
 
-## Updating nucleus-editor
+## Making changes to nucleus-editor
 https://github.com/jacobnelsonfoale/nucleus-Editor/wiki/Compiling-&-Making-Changes
